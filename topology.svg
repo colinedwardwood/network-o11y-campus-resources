@@ -1,0 +1,221 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="987" viewBox="0 0 1440 987"><defs>
+<filter id="text-shadow" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur in="SourceAlpha" stdDeviation="1.5" result="blur"/>
+  <feFlood flood-color="#3C3E41" result="color"/>
+  <feComposite in="color" in2="blur" operator="in" result="shadow"/>
+  <feMerge>
+    <feMergeNode in="shadow"/>
+    <feMergeNode in="SourceGraphic"/>
+  </feMerge>
+</filter>
+</defs><g class="export-graph-layer" transform="translate(-78.83046246257368, 141.70966284601099) scale(1.0900161169765323)"><g class="export-edge" data-id="Clab-Link0"><path d="M 460 80 L 460 -20" fill="none" stroke="#00df2b" stroke-width="2.5" opacity="0.5"/><g class="edge-label"><circle cx="460" cy="62" r="6" fill="#bec8d2" stroke="rgba(0, 0, 0, 0.25)" stroke-width="0.7"/><text x="460" y="62" font-size="9" font-family='Helvetica, Arial, sans-serif' dominant-baseline="middle" alignment-baseline="middle" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.6" paint-order="stroke" stroke-linejoin="round">1</text></g><g class="edge-label"><circle cx="460" cy="-2" r="6" fill="#bec8d2" stroke="rgba(0, 0, 0, 0.25)" stroke-width="0.7"/><text x="460" y="-2" font-size="9" font-family='Helvetica, Arial, sans-serif' dominant-baseline="middle" alignment-baseline="middle" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.6" paint-order="stroke" stroke-linejoin="round">1</text></g></g><g class="export-edge" data-id="Clab-Link1"><path d="M 524 180 L 476 120" fill="none" stroke="#00df2b" stroke-width="2.5" opacity="0.5"/><g class="edge-label"><circle cx="512.7554891440203" cy="165.94436143002545" r="6" fill="#bec8d2" stroke="rgba(0, 0, 0, 0.25)" stroke-width="0.7"/><text x="512.7554891440203" y="165.94436143002545" font-size="9" font-family='Helvetica, Arial, sans-serif' dominant-baseline="middle" alignment-baseline="middle" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.6" paint-order="stroke" stroke-linejoin="round">1</text></g><g class="edge-label"><circle cx="487.2445108559796" cy="134.05563856997455" r="6" fill="#bec8d2" stroke="rgba(0, 0, 0, 0.25)" stroke-width="0.7"/><text x="487.2445108559796" y="134.05563856997455" font-size="9" font-family='Helvetica, Arial, sans-serif' dominant-baseline="middle" alignment-baseline="middle" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.6" paint-order="stroke" stroke-linejoin="round">2</text></g></g><g class="export-edge" data-id="Clab-Link2"><path d="M 380 180 L 440 120" fill="none" stroke="#00df2b" stroke-width="2.5" opacity="0.5"/><g class="edge-label"><circle cx="392.72792206135784" cy="167.27207793864216" r="6" fill="#bec8d2" stroke="rgba(0, 0, 0, 0.25)" stroke-width="0.7"/><text x="392.72792206135784" y="167.27207793864216" font-size="9" font-family='Helvetica, Arial, sans-serif' dominant-baseline="middle" alignment-baseline="middle" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.6" paint-order="stroke" stroke-linejoin="round">1</text></g><g class="edge-label"><circle cx="427.27207793864216" cy="132.72792206135784" r="6" fill="#bec8d2" stroke="rgba(0, 0, 0, 0.25)" stroke-width="0.7"/><text x="427.27207793864216" y="132.72792206135784" font-size="9" font-family='Helvetica, Arial, sans-serif' dominant-baseline="middle" alignment-baseline="middle" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.6" paint-order="stroke" stroke-linejoin="round">3</text></g></g><g class="export-edge" data-id="Clab-Link3"><path d="M 520 200 L 380 200" fill="none" stroke="#00df2b" stroke-width="2.5" opacity="0.5"/><g class="edge-label"><circle cx="502" cy="200" r="6" fill="#bec8d2" stroke="rgba(0, 0, 0, 0.25)" stroke-width="0.7"/><text x="502" y="200" font-size="9" font-family='Helvetica, Arial, sans-serif' dominant-baseline="middle" alignment-baseline="middle" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.6" paint-order="stroke" stroke-linejoin="round">2</text></g><g class="edge-label"><circle cx="398" cy="200" r="6" fill="#bec8d2" stroke="rgba(0, 0, 0, 0.25)" stroke-width="0.7"/><text x="398" y="200" font-size="9" font-family='Helvetica, Arial, sans-serif' dominant-baseline="middle" alignment-baseline="middle" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.6" paint-order="stroke" stroke-linejoin="round">2</text></g></g><g class="export-edge" data-id="Clab-Link4"><path d="M 520 217.77777777777777 L 380 342.22222222222223" fill="none" stroke="#00df2b" stroke-width="2.5" opacity="0.5"/><g class="edge-label"><circle cx="506.5466322636941" cy="229.73632687671633" r="6" fill="#bec8d2" stroke="rgba(0, 0, 0, 0.25)" stroke-width="0.7"/><text x="506.5466322636941" y="229.73632687671633" font-size="9" font-family='Helvetica, Arial, sans-serif' dominant-baseline="middle" alignment-baseline="middle" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.6" paint-order="stroke" stroke-linejoin="round">3</text></g><g class="edge-label"><circle cx="393.4533677363059" cy="330.2636731232837" r="6" fill="#bec8d2" stroke="rgba(0, 0, 0, 0.25)" stroke-width="0.7"/><text x="393.4533677363059" y="330.2636731232837" font-size="9" font-family='Helvetica, Arial, sans-serif' dominant-baseline="middle" alignment-baseline="middle" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.6" paint-order="stroke" stroke-linejoin="round">1</text></g></g><g class="export-edge" data-id="Clab-Link5"><path d="M 360 220 L 360 340" fill="none" stroke="#00df2b" stroke-width="2.5" opacity="0.5"/><g class="edge-label"><circle cx="360" cy="238" r="6" fill="#bec8d2" stroke="rgba(0, 0, 0, 0.25)" stroke-width="0.7"/><text x="360" y="238" font-size="9" font-family='Helvetica, Arial, sans-serif' dominant-baseline="middle" alignment-baseline="middle" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.6" paint-order="stroke" stroke-linejoin="round">3</text></g><g class="edge-label"><circle cx="360" cy="322" r="6" fill="#bec8d2" stroke="rgba(0, 0, 0, 0.25)" stroke-width="0.7"/><text x="360" y="322" font-size="9" font-family='Helvetica, Arial, sans-serif' dominant-baseline="middle" alignment-baseline="middle" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.6" paint-order="stroke" stroke-linejoin="round">2</text></g></g><g class="export-edge" data-id="Clab-Link6"><path d="M 540 220 L 540 340" fill="none" stroke="#00df2b" stroke-width="2.5" opacity="0.5"/><g class="edge-label"><circle cx="540" cy="238" r="6" fill="#bec8d2" stroke="rgba(0, 0, 0, 0.25)" stroke-width="0.7"/><text x="540" y="238" font-size="9" font-family='Helvetica, Arial, sans-serif' dominant-baseline="middle" alignment-baseline="middle" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.6" paint-order="stroke" stroke-linejoin="round">4</text></g><g class="edge-label"><circle cx="540" cy="322" r="6" fill="#bec8d2" stroke="rgba(0, 0, 0, 0.25)" stroke-width="0.7"/><text x="540" y="322" font-size="9" font-family='Helvetica, Arial, sans-serif' dominant-baseline="middle" alignment-baseline="middle" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.6" paint-order="stroke" stroke-linejoin="round">1</text></g></g><g class="export-edge" data-id="Clab-Link7"><path d="M 380 217.77777777777777 L 520 342.22222222222223" fill="none" stroke="#00df2b" stroke-width="2.5" opacity="0.5"/><g class="edge-label"><circle cx="393.4533677363059" cy="229.73632687671633" r="6" fill="#bec8d2" stroke="rgba(0, 0, 0, 0.25)" stroke-width="0.7"/><text x="393.4533677363059" y="229.73632687671633" font-size="9" font-family='Helvetica, Arial, sans-serif' dominant-baseline="middle" alignment-baseline="middle" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.6" paint-order="stroke" stroke-linejoin="round">4</text></g><g class="edge-label"><circle cx="506.5466322636941" cy="330.2636731232837" r="6" fill="#bec8d2" stroke="rgba(0, 0, 0, 0.25)" stroke-width="0.7"/><text x="506.5466322636941" y="330.2636731232837" font-size="9" font-family='Helvetica, Arial, sans-serif' dominant-baseline="middle" alignment-baseline="middle" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.6" paint-order="stroke" stroke-linejoin="round">2</text></g></g><g class="export-edge" data-id="Clab-Link8"><path d="M 560 200 L 720 200" fill="none" stroke="#00df2b" stroke-width="2.5" opacity="0.5"/><g class="edge-label"><circle cx="578" cy="200" r="6" fill="#bec8d2" stroke="rgba(0, 0, 0, 0.25)" stroke-width="0.7"/><text x="578" y="200" font-size="9" font-family='Helvetica, Arial, sans-serif' dominant-baseline="middle" alignment-baseline="middle" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.6" paint-order="stroke" stroke-linejoin="round">5</text></g><g class="edge-label"><circle cx="702" cy="200" r="6" fill="#bec8d2" stroke="rgba(0, 0, 0, 0.25)" stroke-width="0.7"/><text x="702" y="200" font-size="9" font-family='Helvetica, Arial, sans-serif' dominant-baseline="middle" alignment-baseline="middle" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.6" paint-order="stroke" stroke-linejoin="round">1</text></g></g><g class="export-edge" data-id="Clab-Link9"><path d="M 380 200 L 720 200" fill="none" stroke="#00df2b" stroke-width="2.5" opacity="0.5"/><g class="edge-label"><circle cx="398" cy="200" r="6" fill="#bec8d2" stroke="rgba(0, 0, 0, 0.25)" stroke-width="0.7"/><text x="398" y="200" font-size="9" font-family='Helvetica, Arial, sans-serif' dominant-baseline="middle" alignment-baseline="middle" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.6" paint-order="stroke" stroke-linejoin="round">5</text></g><g class="edge-label"><circle cx="702" cy="200" r="6" fill="#bec8d2" stroke="rgba(0, 0, 0, 0.25)" stroke-width="0.7"/><text x="702" y="200" font-size="9" font-family='Helvetica, Arial, sans-serif' dominant-baseline="middle" alignment-baseline="middle" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.6" paint-order="stroke" stroke-linejoin="round">2</text></g></g><g class="export-edge" data-id="Clab-Link10"><path d="M 540 380 L 540 500" fill="none" stroke="#00df2b" stroke-width="2.5" opacity="0.5"/><g class="edge-label"><circle cx="540" cy="398" r="6" fill="#bec8d2" stroke="rgba(0, 0, 0, 0.25)" stroke-width="0.7"/><text x="540" y="398" font-size="9" font-family='Helvetica, Arial, sans-serif' dominant-baseline="middle" alignment-baseline="middle" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.6" paint-order="stroke" stroke-linejoin="round">3</text></g><g class="edge-label"><circle cx="540" cy="482" r="6" fill="#bec8d2" stroke="rgba(0, 0, 0, 0.25)" stroke-width="0.7"/><text x="540" y="482" font-size="9" font-family='Helvetica, Arial, sans-serif' dominant-baseline="middle" alignment-baseline="middle" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.6" paint-order="stroke" stroke-linejoin="round">1</text></g></g><g class="export-edge" data-id="Clab-Link11"><path d="M 360 380 L 360 500" fill="none" stroke="#00df2b" stroke-width="2.5" opacity="0.5"/><g class="edge-label"><circle cx="360" cy="398" r="6" fill="#bec8d2" stroke="rgba(0, 0, 0, 0.25)" stroke-width="0.7"/><text x="360" y="398" font-size="9" font-family='Helvetica, Arial, sans-serif' dominant-baseline="middle" alignment-baseline="middle" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.6" paint-order="stroke" stroke-linejoin="round">3</text></g><g class="edge-label"><circle cx="360" cy="482" r="6" fill="#bec8d2" stroke="rgba(0, 0, 0, 0.25)" stroke-width="0.7"/><text x="360" y="482" font-size="9" font-family='Helvetica, Arial, sans-serif' dominant-baseline="middle" alignment-baseline="middle" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.6" paint-order="stroke" stroke-linejoin="round">1</text></g></g><g class="export-edge" data-id="Clab-Link12"><path d="M 360 540 L 360 680" fill="none" stroke="#00df2b" stroke-width="2.5" opacity="0.5"/><g class="edge-label"><circle cx="360" cy="558" r="6" fill="#bec8d2" stroke="rgba(0, 0, 0, 0.25)" stroke-width="0.7"/><text x="360" y="558" font-size="9" font-family='Helvetica, Arial, sans-serif' dominant-baseline="middle" alignment-baseline="middle" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.6" paint-order="stroke" stroke-linejoin="round">2</text></g><g class="edge-label"><circle cx="360" cy="662" r="6" fill="#bec8d2" stroke="rgba(0, 0, 0, 0.25)" stroke-width="0.7"/><text x="360" y="662" font-size="9" font-family='Helvetica, Arial, sans-serif' dominant-baseline="middle" alignment-baseline="middle" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.6" paint-order="stroke" stroke-linejoin="round">1</text></g></g><g class="export-edge" data-id="Clab-Link13"><path d="M 540 540 L 540 680" fill="none" stroke="#00df2b" stroke-width="2.5" opacity="0.5"/><g class="edge-label"><circle cx="540" cy="558" r="6" fill="#bec8d2" stroke="rgba(0, 0, 0, 0.25)" stroke-width="0.7"/><text x="540" y="558" font-size="9" font-family='Helvetica, Arial, sans-serif' dominant-baseline="middle" alignment-baseline="middle" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.6" paint-order="stroke" stroke-linejoin="round">2</text></g><g class="edge-label"><circle cx="540" cy="662" r="6" fill="#bec8d2" stroke="rgba(0, 0, 0, 0.25)" stroke-width="0.7"/><text x="540" y="662" font-size="9" font-family='Helvetica, Arial, sans-serif' dominant-baseline="middle" alignment-baseline="middle" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.6" paint-order="stroke" stroke-linejoin="round">1</text></g></g><g class="export-edge" data-id="Clab-Link14"><path d="M 740 220 L 740 500" fill="none" stroke="#00df2b" stroke-width="2.5" opacity="0.5"/><g class="edge-label"><circle cx="740" cy="238" r="6" fill="#bec8d2" stroke="rgba(0, 0, 0, 0.25)" stroke-width="0.7"/><text x="740" y="238" font-size="9" font-family='Helvetica, Arial, sans-serif' dominant-baseline="middle" alignment-baseline="middle" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.6" paint-order="stroke" stroke-linejoin="round">3</text></g><g class="edge-label"><circle cx="740" cy="482" r="6" fill="#bec8d2" stroke="rgba(0, 0, 0, 0.25)" stroke-width="0.7"/><text x="740" y="482" font-size="9" font-family='Helvetica, Arial, sans-serif' dominant-baseline="middle" alignment-baseline="middle" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.6" paint-order="stroke" stroke-linejoin="round">1</text></g></g><g class="export-node topology-node" data-id="virbr0"><g transform="rotate(0 460 -40)"><rect x="440" y="-60" width="40" height="40" rx="4" ry="4" fill="#005aff"/><g transform="translate(440, -60)" style="color: #005aff"><g transform="scale(0.3333)">
+                        
+                        <rect height="120" width="120" fill="currentColor" />
+                        <g>
+                            <path
+                                fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"
+                                d="M20,70.9c0.6,8,7.8,14.6,16.2,14.6h42.9c7.1,0,13.9-3.6,17.8-9.5c7.8-11.6,0-28.6-13.9-30.8
+                                c-1.9-0.2-3.5-0.2-5.4,0l-2,0.2c-1.5,0.2-3-0.5-3.7-2c-3.2-5.8-9.8-9.6-17.3-8.7c-7.8,0.9-15.1,7.2-15.1,14.9v1.3
+                                c0,2-1.7,3.6-3.7,3.6h-0.2C26.7,54.5,19.4,62,20,70.9z"
+                            />
+                        </g>
+                    </g></g></g><rect x="436.2" y="-18" width="47.599999999999994" height="15" fill="rgba(0, 0, 0, 0.85)" rx="3" ry="3"/><text x="460" y="-8.2" font-size="11" font-weight="500" font-family="system-ui, -apple-system, sans-serif" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.8" paint-order="stroke" stroke-linejoin="round" filter="url(#text-shadow)">virbr0</text></g><g class="export-node topology-node" data-id="fw-01"><g transform="rotate(0 460 100)"><rect x="440" y="80" width="40" height="40" rx="4" ry="4" fill="#005aff"/><g transform="translate(440, 80)" style="color: #005aff"><g transform="scale(0.3333)">
+                        
+                        <rect height="120" width="120" fill="currentColor" />
+                        <g>
+                            <g>
+                                <path d="M71.7,19.7V48h28" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M91.2,38.5l7.5,7.6c1.3,1.3,1.3,3.1,0,4.3L91.1,58" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                            </g>
+                            <g>
+                                <path d="M20,47.8h28.4v-28" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M38.8,28.3l7.6-7.5c1.3-1.3,3.1-1.3,4.3,0l7.7,7.6" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                            </g>
+                            <g>
+                                <path d="M48,100.3V72H20" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M28.5,81.5L21,73.9c-1.3-1.3-1.3-3.1,0-4.3l7.6-7.7" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                            </g>
+                            <g>
+                                <path d="M100,71.9H71.6v28" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M81.2,91.4l-7.6,7.5c-1.3,1.3-3.1,1.3-4.3,0l-7.7-7.6" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                            </g>
+                        </g>
+                    </g></g></g><rect x="439.5" y="122" width="41" height="15" fill="rgba(0, 0, 0, 0.85)" rx="3" ry="3"/><text x="460" y="131.8" font-size="11" font-weight="500" font-family="system-ui, -apple-system, sans-serif" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.8" paint-order="stroke" stroke-linejoin="round" filter="url(#text-shadow)">fw-01</text></g><g class="export-node topology-node" data-id="core-01"><g transform="rotate(0 540 200)"><rect x="520" y="180" width="40" height="40" rx="4" ry="4" fill="#005aff"/><g transform="translate(520, 180)" style="color: #005aff"><g transform="scale(0.3333)">
+                        
+                        <rect height="120" width="120" fill="currentColor" />
+                        <g>
+                            <g>
+                                <path d="M71.7,19.7V48h28" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M91.2,38.5l7.5,7.6c1.3,1.3,1.3,3.1,0,4.3L91.1,58" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                            </g>
+                            <g>
+                                <path d="M20,47.8h28.4v-28" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M38.8,28.3l7.6-7.5c1.3-1.3,3.1-1.3,4.3,0l7.7,7.6" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                            </g>
+                            <g>
+                                <path d="M48,100.3V72H20" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M28.5,81.5L21,73.9c-1.3-1.3-1.3-3.1,0-4.3l7.6-7.7" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                            </g>
+                            <g>
+                                <path d="M100,71.9H71.6v28" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M81.2,91.4l-7.6,7.5c-1.3,1.3-3.1,1.3-4.3,0l-7.7-7.6" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                            </g>
+                        </g>
+                    </g></g></g><rect x="512.9" y="222" width="54.199999999999996" height="15" fill="rgba(0, 0, 0, 0.85)" rx="3" ry="3"/><text x="540" y="231.8" font-size="11" font-weight="500" font-family="system-ui, -apple-system, sans-serif" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.8" paint-order="stroke" stroke-linejoin="round" filter="url(#text-shadow)">core-01</text></g><g class="export-node topology-node" data-id="core-02"><g transform="rotate(0 360 200)"><rect x="340" y="180" width="40" height="40" rx="4" ry="4" fill="#005aff"/><g transform="translate(340, 180)" style="color: #005aff"><g transform="scale(0.3333)">
+                        
+                        <rect height="120" width="120" fill="currentColor" />
+                        <g>
+                            <g>
+                                <path d="M71.7,19.7V48h28" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M91.2,38.5l7.5,7.6c1.3,1.3,1.3,3.1,0,4.3L91.1,58" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                            </g>
+                            <g>
+                                <path d="M20,47.8h28.4v-28" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M38.8,28.3l7.6-7.5c1.3-1.3,3.1-1.3,4.3,0l7.7,7.6" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                            </g>
+                            <g>
+                                <path d="M48,100.3V72H20" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M28.5,81.5L21,73.9c-1.3-1.3-1.3-3.1,0-4.3l7.6-7.7" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                            </g>
+                            <g>
+                                <path d="M100,71.9H71.6v28" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M81.2,91.4l-7.6,7.5c-1.3,1.3-3.1,1.3-4.3,0l-7.7-7.6" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                            </g>
+                        </g>
+                    </g></g></g><rect x="332.9" y="222" width="54.199999999999996" height="15" fill="rgba(0, 0, 0, 0.85)" rx="3" ry="3"/><text x="360" y="231.8" font-size="11" font-weight="500" font-family="system-ui, -apple-system, sans-serif" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.8" paint-order="stroke" stroke-linejoin="round" filter="url(#text-shadow)">core-02</text></g><g class="export-node topology-node" data-id="dist-accounting"><g transform="rotate(0 360 360)"><rect x="340" y="340" width="40" height="40" rx="4" ry="4" fill="#005aff"/><g transform="translate(340, 340)" style="color: #005aff"><g transform="scale(0.3333)">
+                        
+                        <rect height="120" width="120" fill="currentColor" />
+                        <g>
+                            <g>
+                                <path d="M71.7,19.7V48h28" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M91.2,38.5l7.5,7.6c1.3,1.3,1.3,3.1,0,4.3L91.1,58" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                            </g>
+                            <g>
+                                <path d="M20,47.8h28.4v-28" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M38.8,28.3l7.6-7.5c1.3-1.3,3.1-1.3,4.3,0l7.7,7.6" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                            </g>
+                            <g>
+                                <path d="M48,100.3V72H20" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M28.5,81.5L21,73.9c-1.3-1.3-1.3-3.1,0-4.3l7.6-7.7" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                            </g>
+                            <g>
+                                <path d="M100,71.9H71.6v28" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M81.2,91.4l-7.6,7.5c-1.3,1.3-3.1,1.3-4.3,0l-7.7-7.6" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                            </g>
+                        </g>
+                    </g></g></g><rect x="316" y="382" width="88" height="15" fill="rgba(0, 0, 0, 0.85)" rx="3" ry="3"/><text x="360" y="391.8" font-size="11" font-weight="500" font-family="system-ui, -apple-system, sans-serif" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.8" paint-order="stroke" stroke-linejoin="round" filter="url(#text-shadow)">dist-accoun…</text></g><g class="export-node topology-node" data-id="dist-rnd"><g transform="rotate(0 540 360)"><rect x="520" y="340" width="40" height="40" rx="4" ry="4" fill="#005aff"/><g transform="translate(520, 340)" style="color: #005aff"><g transform="scale(0.3333)">
+                        
+                        <rect height="120" width="120" fill="currentColor" />
+                        <g>
+                            <g>
+                                <path d="M71.7,19.7V48h28" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M91.2,38.5l7.5,7.6c1.3,1.3,1.3,3.1,0,4.3L91.1,58" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                            </g>
+                            <g>
+                                <path d="M20,47.8h28.4v-28" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M38.8,28.3l7.6-7.5c1.3-1.3,3.1-1.3,4.3,0l7.7,7.6" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                            </g>
+                            <g>
+                                <path d="M48,100.3V72H20" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M28.5,81.5L21,73.9c-1.3-1.3-1.3-3.1,0-4.3l7.6-7.7" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                            </g>
+                            <g>
+                                <path d="M100,71.9H71.6v28" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M81.2,91.4l-7.6,7.5c-1.3,1.3-3.1,1.3-4.3,0l-7.7-7.6" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                            </g>
+                        </g>
+                    </g></g></g><rect x="509.6" y="382" width="60.8" height="15" fill="rgba(0, 0, 0, 0.85)" rx="3" ry="3"/><text x="540" y="391.8" font-size="11" font-weight="500" font-family="system-ui, -apple-system, sans-serif" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.8" paint-order="stroke" stroke-linejoin="round" filter="url(#text-shadow)">dist-rnd</text></g><g class="export-node topology-node" data-id="dist-datacenter"><g transform="rotate(0 740 200)"><rect x="720" y="180" width="40" height="40" rx="4" ry="4" fill="#005aff"/><g transform="translate(720, 180)" style="color: #005aff"><g transform="scale(0.3333)">
+                        
+                        <rect height="120" width="120" fill="currentColor" />
+                        <g>
+                            <g>
+                                <path d="M71.7,19.7V48h28" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M91.2,38.5l7.5,7.6c1.3,1.3,1.3,3.1,0,4.3L91.1,58" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                            </g>
+                            <g>
+                                <path d="M20,47.8h28.4v-28" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M38.8,28.3l7.6-7.5c1.3-1.3,3.1-1.3,4.3,0l7.7,7.6" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                            </g>
+                            <g>
+                                <path d="M48,100.3V72H20" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M28.5,81.5L21,73.9c-1.3-1.3-1.3-3.1,0-4.3l7.6-7.7" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                            </g>
+                            <g>
+                                <path d="M100,71.9H71.6v28" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M81.2,91.4l-7.6,7.5c-1.3,1.3-3.1,1.3-4.3,0l-7.7-7.6" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                            </g>
+                        </g>
+                    </g></g></g><rect x="696" y="222" width="88" height="15" fill="rgba(0, 0, 0, 0.85)" rx="3" ry="3"/><text x="740" y="231.8" font-size="11" font-weight="500" font-family="system-ui, -apple-system, sans-serif" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.8" paint-order="stroke" stroke-linejoin="round" filter="url(#text-shadow)">dist-datace…</text></g><g class="export-node topology-node" data-id="access-accounting"><g transform="rotate(0 360 520)"><rect x="340" y="500" width="40" height="40" rx="4" ry="4" fill="#005aff"/><g transform="translate(340, 500)" style="color: #005aff"><g transform="scale(0.3333)">
+                        
+                        <rect height="120" width="120" fill="currentColor" />
+                        <g>
+                            <g>
+                                <path d="M91.5,27.3l7.6,7.6c1.3,1.3,1.3,3.1,0,4.3l-7.6,7.7" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M28.5,46.9l-7.6-7.6c-1.3-1.3-1.3-3.1,0-4.3l7.6-7.7" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                            </g>
+                            <g>
+                                <path d="M91.5,73.1l7.6,7.6c1.3,1.3,1.3,3.1,0,4.3l-7.6,7.7" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M28.5,92.7l-7.6-7.6c-1.3-1.3-1.3-3.1,0-4.3l7.6-7.7" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                            </g>
+                            <g>
+                                <path d="M96.6,36.8H67.9l-16,45.9H23.2" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M96.6,82.7H67.9l-16-45.9H23.2" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                            </g>
+                        </g>
+                    </g></g></g><rect x="316" y="542" width="88" height="15" fill="rgba(0, 0, 0, 0.85)" rx="3" ry="3"/><text x="360" y="551.8" font-size="11" font-weight="500" font-family="system-ui, -apple-system, sans-serif" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.8" paint-order="stroke" stroke-linejoin="round" filter="url(#text-shadow)">access-acco…</text></g><g class="export-node topology-node" data-id="access-rnd"><g transform="rotate(0 540 520)"><rect x="520" y="500" width="40" height="40" rx="4" ry="4" fill="#005aff"/><g transform="translate(520, 500)" style="color: #005aff"><g transform="scale(0.3333)">
+                        
+                        <rect height="120" width="120" fill="currentColor" />
+                        <g>
+                            <g>
+                                <path d="M91.5,27.3l7.6,7.6c1.3,1.3,1.3,3.1,0,4.3l-7.6,7.7" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M28.5,46.9l-7.6-7.6c-1.3-1.3-1.3-3.1,0-4.3l7.6-7.7" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                            </g>
+                            <g>
+                                <path d="M91.5,73.1l7.6,7.6c1.3,1.3,1.3,3.1,0,4.3l-7.6,7.7" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M28.5,92.7l-7.6-7.6c-1.3-1.3-1.3-3.1,0-4.3l7.6-7.7" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                            </g>
+                            <g>
+                                <path d="M96.6,36.8H67.9l-16,45.9H23.2" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M96.6,82.7H67.9l-16-45.9H23.2" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                            </g>
+                        </g>
+                    </g></g></g><rect x="503" y="542" width="74" height="15" fill="rgba(0, 0, 0, 0.85)" rx="3" ry="3"/><text x="540" y="551.8" font-size="11" font-weight="500" font-family="system-ui, -apple-system, sans-serif" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.8" paint-order="stroke" stroke-linejoin="round" filter="url(#text-shadow)">access-rnd</text></g><g class="export-node topology-node" data-id="access-datacenter"><g transform="rotate(0 740 520)"><rect x="720" y="500" width="40" height="40" rx="4" ry="4" fill="#005aff"/><g transform="translate(720, 500)" style="color: #005aff"><g transform="scale(0.3333)">
+                        
+                        <rect height="120" width="120" fill="currentColor" />
+                        <g>
+                            <g>
+                                <path d="M91.5,27.3l7.6,7.6c1.3,1.3,1.3,3.1,0,4.3l-7.6,7.7" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M28.5,46.9l-7.6-7.6c-1.3-1.3-1.3-3.1,0-4.3l7.6-7.7" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                            </g>
+                            <g>
+                                <path d="M91.5,73.1l7.6,7.6c1.3,1.3,1.3,3.1,0,4.3l-7.6,7.7" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M28.5,92.7l-7.6-7.6c-1.3-1.3-1.3-3.1,0-4.3l7.6-7.7" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                            </g>
+                            <g>
+                                <path d="M96.6,36.8H67.9l-16,45.9H23.2" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M96.6,82.7H67.9l-16-45.9H23.2" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                            </g>
+                        </g>
+                    </g></g></g><rect x="696" y="542" width="88" height="15" fill="rgba(0, 0, 0, 0.85)" rx="3" ry="3"/><text x="740" y="551.8" font-size="11" font-weight="500" font-family="system-ui, -apple-system, sans-serif" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.8" paint-order="stroke" stroke-linejoin="round" filter="url(#text-shadow)">access-data…</text></g><g class="export-node topology-node" data-id="accounting-client"><g transform="rotate(0 360 700)"><rect x="340" y="680" width="40" height="40" rx="4" ry="4" fill="#005aff"/><g transform="translate(340, 680)" style="color: #005aff"><g transform="scale(0.3333)">
+                            
+                            <rect height="120" width="120" fill="currentColor" />
+                            <g>
+                                <path
+                                    fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"
+                                    d="M100,91.1H20H100z M89.1,32.5c0-0.5,0-1-0.2-1.4c-0.2-0.5-0.4-0.9-0.8-1.2
+                                    c-0.3-0.3-0.8-0.6-1.2-0.8c-0.5-0.2-0.9-0.2-1.4-0.2H34.6c-0.5,0-1,0-1.4,0.2
+                                    c-0.5,0.2-0.9,0.4-1.2,0.8c-0.3,0.3-0.6,0.8-0.8,1.2c-0.2,0.5-0.2,0.9-0.2,1.4V76h58.2V32.5z"
+                                />
+                            </g>
+                        </g></g></g><rect x="316" y="722" width="88" height="15" fill="rgba(0, 0, 0, 0.85)" rx="3" ry="3"/><text x="360" y="731.8" font-size="11" font-weight="500" font-family="system-ui, -apple-system, sans-serif" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.8" paint-order="stroke" stroke-linejoin="round" filter="url(#text-shadow)">accounting-…</text></g><g class="export-node topology-node" data-id="rnd-client"><g transform="rotate(0 540 700)"><rect x="520" y="680" width="40" height="40" rx="4" ry="4" fill="#005aff"/><g transform="translate(520, 680)" style="color: #005aff"><g transform="scale(0.3333)">
+                            
+                            <rect height="120" width="120" fill="currentColor" />
+                            <g>
+                                <path
+                                    fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"
+                                    d="M100,91.1H20H100z M89.1,32.5c0-0.5,0-1-0.2-1.4c-0.2-0.5-0.4-0.9-0.8-1.2
+                                    c-0.3-0.3-0.8-0.6-1.2-0.8c-0.5-0.2-0.9-0.2-1.4-0.2H34.6c-0.5,0-1,0-1.4,0.2
+                                    c-0.5,0.2-0.9,0.4-1.2,0.8c-0.3,0.3-0.6,0.8-0.8,1.2c-0.2,0.5-0.2,0.9-0.2,1.4V76h58.2V32.5z"
+                                />
+                            </g>
+                        </g></g></g><rect x="503" y="722" width="74" height="15" fill="rgba(0, 0, 0, 0.85)" rx="3" ry="3"/><text x="540" y="731.8" font-size="11" font-weight="500" font-family="system-ui, -apple-system, sans-serif" fill="#FFFFFF" text-anchor="middle" stroke="rgba(0, 0, 0, 0.95)" stroke-width="0.8" paint-order="stroke" stroke-linejoin="round" filter="url(#text-shadow)">rnd-client</text></g></g></svg>
